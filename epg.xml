@@ -53,47 +53,11 @@
     <display-name>Racing</display-name>
     <lcn>529</lcn>
   </channel>
-  <programme start="20261223000000 +1000" stop="20261223060000 +1000" channel="ESP">
+  <programme start="20261224000000 +1000" stop="20261224060000 +1000" channel="ESP">
     <title lang="en">ESPN programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223060000 +1000" stop="20261223110000 +1000" channel="ESP">
-    <title lang="en">ESPN programming</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223110000 +1000" stop="20261223133000 +1000" channel="ESP">
-    <title lang="en">Oklahoma City Thunder - Detroit Pistons</title>
-    <sub-title lang="en">NBA</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223133000 +1000" stop="20261223163000 +1000" channel="ESP">
-    <title lang="en">Golden State Warriors - Dallas Mavericks</title>
-    <sub-title lang="en">NBA</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223163000 +1000" stop="20261223190000 +1000" channel="ESP">
-    <title lang="en">ESPN programming</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223190000 +1000" stop="20261223220000 +1000" channel="ESP">
-    <title lang="en">Melbourne United - Cairns</title>
-    <sub-title lang="en">NBL</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223220000 +1000" stop="20261224040000 +1000" channel="ESP">
-    <title lang="en">ESPN programming</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224040000 +1000" stop="20261224050000 +1000" channel="ESP">
-    <title lang="en">ESPN programming</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224050000 +1000" stop="20261224080000 +1000" channel="ESP">
-    <title lang="en">Louisiana-Lafayette - Jacksonville State</title>
-    <sub-title lang="en">NCAA FBS</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224080000 +1000" stop="20261224083000 +1000" channel="ESP">
+  <programme start="20261224060000 +1000" stop="20261224083000 +1000" channel="ESP">
     <title lang="en">ESPN programming</title>
     <category lang="en">Sports</category>
   </programme>
@@ -229,70 +193,74 @@
     <title lang="en">ESPN programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261228010000 +1000" stop="20261228070000 +1000" channel="ESP">
+  <programme start="20261228010000 +1000" stop="20261228040000 +1000" channel="ESP">
     <title lang="en">ESPN programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261228070000 +1000" stop="20261228130000 +1000" channel="ESP">
+  <programme start="20261228040000 +1000" stop="20261228070000 +1000" channel="ESP">
+    <title lang="en">Pittsburgh Steelers - Carolina Panthers</title>
+    <sub-title lang="en">NFL</sub-title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261228070000 +1000" stop="20261228072500 +1000" channel="ESP">
     <title lang="en">ESPN programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261228130000 +1000" stop="20261228143000 +1000" channel="ESP">
+  <programme start="20261228072500 +1000" stop="20261228102500 +1000" channel="ESP">
+    <title lang="en">Kansas City Chiefs - San Francisco 49ers</title>
+    <sub-title lang="en">NFL</sub-title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261228102500 +1000" stop="20261228111500 +1000" channel="ESP">
     <title lang="en">ESPN programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223000000 +1000" stop="20261223060000 +1000" channel="ES2">
+  <programme start="20261228111500 +1000" stop="20261228141500 +1000" channel="ESP">
+    <title lang="en">Dallas Cowboys - Jacksonville Jaguars</title>
+    <sub-title lang="en">NFL</sub-title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261228141500 +1000" stop="20261228201500 +1000" channel="ESP">
+    <title lang="en">ESPN programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261228201500 +1000" stop="20261229021500 +1000" channel="ESP">
+    <title lang="en">ESPN programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229021500 +1000" stop="20261229081500 +1000" channel="ESP">
+    <title lang="en">ESPN programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229081500 +1000" stop="20261229141500 +1000" channel="ESP">
+    <title lang="en">ESPN programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229141500 +1000" stop="20261229201500 +1000" channel="ESP">
+    <title lang="en">ESPN programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229201500 +1000" stop="20261229210000 +1000" channel="ESP">
+    <title lang="en">ESPN programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224000000 +1000" stop="20261224060000 +1000" channel="ES2">
     <title lang="en">ESPN2 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223060000 +1000" stop="20261223080000 +1000" channel="ES2">
+  <programme start="20261224060000 +1000" stop="20261224120000 +1000" channel="ES2">
     <title lang="en">ESPN2 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223080000 +1000" stop="20261223110000 +1000" channel="ES2">
-    <title lang="en">Toledo - Georgia Southern</title>
-    <sub-title lang="en">NCAA FBS</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223110000 +1000" stop="20261223123000 +1000" channel="ES2">
+  <programme start="20261224120000 +1000" stop="20261224180000 +1000" channel="ES2">
     <title lang="en">ESPN2 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223123000 +1000" stop="20261223153000 +1000" channel="ES2">
-    <title lang="en">Anaheim Ducks - Vegas Golden Knights</title>
-    <sub-title lang="en">NHL</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223153000 +1000" stop="20261223180000 +1000" channel="ES2">
+  <programme start="20261224180000 +1000" stop="20261225000000 +1000" channel="ES2">
     <title lang="en">ESPN2 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223180000 +1000" stop="20261223210000 +1000" channel="ES2">
-    <title lang="en">Townsville W - Tasmania Jewels W</title>
-    <sub-title lang="en">WNBL Women</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223210000 +1000" stop="20261224030000 +1000" channel="ES2">
-    <title lang="en">ESPN2 programming</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224030000 +1000" stop="20261224090000 +1000" channel="ES2">
-    <title lang="en">ESPN2 programming</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224090000 +1000" stop="20261224150000 +1000" channel="ES2">
-    <title lang="en">ESPN2 programming</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224150000 +1000" stop="20261224210000 +1000" channel="ES2">
-    <title lang="en">ESPN2 programming</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224210000 +1000" stop="20261225030000 +1000" channel="ES2">
-    <title lang="en">ESPN2 programming</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261225030000 +1000" stop="20261225053000 +1000" channel="ES2">
+  <programme start="20261225000000 +1000" stop="20261225053000 +1000" channel="ES2">
     <title lang="en">ESPN2 programming</title>
     <category lang="en">Sports</category>
   </programme>
@@ -384,20 +352,45 @@
     <sub-title lang="en">NBA</sub-title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223000000 +1000" stop="20261223060000 +1000" channel="SP2">
-    <title lang="en">FOX League programming</title>
+  <programme start="20261228143000 +1000" stop="20261228203000 +1000" channel="ES2">
+    <title lang="en">ESPN2 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223060000 +1000" stop="20261223120000 +1000" channel="SP2">
-    <title lang="en">FOX League programming</title>
+  <programme start="20261228203000 +1000" stop="20261229023000 +1000" channel="ES2">
+    <title lang="en">ESPN2 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223120000 +1000" stop="20261223180000 +1000" channel="SP2">
-    <title lang="en">FOX League programming</title>
+  <programme start="20261229023000 +1000" stop="20261229050000 +1000" channel="ES2">
+    <title lang="en">ESPN2 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223180000 +1000" stop="20261224000000 +1000" channel="SP2">
-    <title lang="en">FOX League programming</title>
+  <programme start="20261229050000 +1000" stop="20261229080000 +1000" channel="ES2">
+    <title lang="en">Minnesota Wild - Vegas Golden Knights</title>
+    <sub-title lang="en">NHL</sub-title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229080000 +1000" stop="20261229110000 +1000" channel="ES2">
+    <title lang="en">ESPN2 programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229110000 +1000" stop="20261229133000 +1000" channel="ES2">
+    <title lang="en">Boston Celtics - Cleveland Cavaliers</title>
+    <sub-title lang="en">NBA</sub-title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229133000 +1000" stop="20261229160000 +1000" channel="ES2">
+    <title lang="en">Denver Nuggets - Minnesota Timberwolves</title>
+    <sub-title lang="en">NBA</sub-title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229160000 +1000" stop="20261229180000 +1000" channel="ES2">
+    <title lang="en">Sydney W - Tasmania Jewels W</title>
+    <sub-title lang="en">WNBL Women</sub-title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229180000 +1000" stop="20261229210000 +1000" channel="ES2">
+    <title lang="en">Southside W - Townsville W</title>
+    <sub-title lang="en">WNBL Women</sub-title>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261224000000 +1000" stop="20261224060000 +1000" channel="SP2">
@@ -472,45 +465,39 @@
     <title lang="en">FOX League programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261228120000 +1000" stop="20261228143000 +1000" channel="SP2">
+  <programme start="20261228120000 +1000" stop="20261228180000 +1000" channel="SP2">
     <title lang="en">FOX League programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223000000 +1000" stop="20261223060000 +1000" channel="FS1">
+  <programme start="20261228180000 +1000" stop="20261229000000 +1000" channel="SP2">
+    <title lang="en">FOX League programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229000000 +1000" stop="20261229060000 +1000" channel="SP2">
+    <title lang="en">FOX League programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229060000 +1000" stop="20261229120000 +1000" channel="SP2">
+    <title lang="en">FOX League programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229120000 +1000" stop="20261229180000 +1000" channel="SP2">
+    <title lang="en">FOX League programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229180000 +1000" stop="20261229210000 +1000" channel="SP2">
+    <title lang="en">FOX League programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224000000 +1000" stop="20261224060000 +1000" channel="FS1">
     <title lang="en">FOX CRICKET programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223060000 +1000" stop="20261223120000 +1000" channel="FS1">
+  <programme start="20261224060000 +1000" stop="20261224120000 +1000" channel="FS1">
     <title lang="en">FOX CRICKET programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223120000 +1000" stop="20261223174500 +1000" channel="FS1">
-    <title lang="en">FOX CRICKET programming</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223174500 +1000" stop="20261223181500 +1000" channel="FS1">
-    <title lang="en">Adelaide Strikers - Sydney Thunder</title>
-    <sub-title lang="en">Big Bash League</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223181500 +1000" stop="20261223211500 +1000" channel="FS1">
-    <title lang="en">Adelaide Strikers - Sydney Thunder</title>
-    <sub-title lang="en">Big Bash League</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223211500 +1000" stop="20261224031500 +1000" channel="FS1">
-    <title lang="en">FOX CRICKET programming</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224031500 +1000" stop="20261224091500 +1000" channel="FS1">
-    <title lang="en">FOX CRICKET programming</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224091500 +1000" stop="20261224151500 +1000" channel="FS1">
-    <title lang="en">FOX CRICKET programming</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224151500 +1000" stop="20261224174500 +1000" channel="FS1">
+  <programme start="20261224120000 +1000" stop="20261224174500 +1000" channel="FS1">
     <title lang="en">FOX CRICKET programming</title>
     <category lang="en">Sports</category>
   </programme>
@@ -589,24 +576,28 @@
     <title lang="en">FOX CRICKET programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261228142000 +1000" stop="20261228143000 +1000" channel="FS1">
+  <programme start="20261228142000 +1000" stop="20261228202000 +1000" channel="FS1">
     <title lang="en">FOX CRICKET programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223000000 +1000" stop="20261223060000 +1000" channel="FAF">
-    <title lang="en">FOX Footy programming</title>
+  <programme start="20261228202000 +1000" stop="20261229022000 +1000" channel="FS1">
+    <title lang="en">FOX CRICKET programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223060000 +1000" stop="20261223120000 +1000" channel="FAF">
-    <title lang="en">FOX Footy programming</title>
+  <programme start="20261229022000 +1000" stop="20261229082000 +1000" channel="FS1">
+    <title lang="en">FOX CRICKET programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223120000 +1000" stop="20261223180000 +1000" channel="FAF">
-    <title lang="en">FOX Footy programming</title>
+  <programme start="20261229082000 +1000" stop="20261229142000 +1000" channel="FS1">
+    <title lang="en">FOX CRICKET programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223180000 +1000" stop="20261224000000 +1000" channel="FAF">
-    <title lang="en">FOX Footy programming</title>
+  <programme start="20261229142000 +1000" stop="20261229202000 +1000" channel="FS1">
+    <title lang="en">FOX CRICKET programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229202000 +1000" stop="20261229210000 +1000" channel="FS1">
+    <title lang="en">FOX CRICKET programming</title>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261224000000 +1000" stop="20261224060000 +1000" channel="FAF">
@@ -681,35 +672,35 @@
     <title lang="en">FOX Footy programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261228120000 +1000" stop="20261228143000 +1000" channel="FAF">
+  <programme start="20261228120000 +1000" stop="20261228180000 +1000" channel="FAF">
     <title lang="en">FOX Footy programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223000000 +1000" stop="20261223060000 +1000" channel="FS3">
+  <programme start="20261228180000 +1000" stop="20261229000000 +1000" channel="FAF">
+    <title lang="en">FOX Footy programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229000000 +1000" stop="20261229060000 +1000" channel="FAF">
+    <title lang="en">FOX Footy programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229060000 +1000" stop="20261229120000 +1000" channel="FAF">
+    <title lang="en">FOX Footy programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229120000 +1000" stop="20261229180000 +1000" channel="FAF">
+    <title lang="en">FOX Footy programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229180000 +1000" stop="20261229210000 +1000" channel="FAF">
+    <title lang="en">FOX Footy programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224000000 +1000" stop="20261224060000 +1000" channel="FS3">
     <title lang="en">Fox Sports 503 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223060000 +1000" stop="20261223110000 +1000" channel="FS3">
-    <title lang="en">Fox Sports 503 programming</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223110000 +1000" stop="20261223140000 +1000" channel="FS3">
-    <title lang="en">WTGL: Game 13 Final Game 1</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223140000 +1000" stop="20261223200000 +1000" channel="FS3">
-    <title lang="en">Fox Sports 503 programming</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223200000 +1000" stop="20261224020000 +1000" channel="FS3">
-    <title lang="en">Fox Sports 503 programming</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224020000 +1000" stop="20261224080000 +1000" channel="FS3">
-    <title lang="en">Fox Sports 503 programming</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224080000 +1000" stop="20261224100000 +1000" channel="FS3">
+  <programme start="20261224060000 +1000" stop="20261224100000 +1000" channel="FS3">
     <title lang="en">Fox Sports 503 programming</title>
     <category lang="en">Sports</category>
   </programme>
@@ -781,24 +772,28 @@
     <title lang="en">Fox Sports 503 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261228090000 +1000" stop="20261228143000 +1000" channel="FS3">
+  <programme start="20261228090000 +1000" stop="20261228150000 +1000" channel="FS3">
     <title lang="en">Fox Sports 503 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223000000 +1000" stop="20261223060000 +1000" channel="FSP">
-    <title lang="en">Fox Sports 505 programming</title>
+  <programme start="20261228150000 +1000" stop="20261228210000 +1000" channel="FS3">
+    <title lang="en">Fox Sports 503 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223060000 +1000" stop="20261223120000 +1000" channel="FSP">
-    <title lang="en">Fox Sports 505 programming</title>
+  <programme start="20261228210000 +1000" stop="20261229030000 +1000" channel="FS3">
+    <title lang="en">Fox Sports 503 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223120000 +1000" stop="20261223180000 +1000" channel="FSP">
-    <title lang="en">Fox Sports 505 programming</title>
+  <programme start="20261229030000 +1000" stop="20261229090000 +1000" channel="FS3">
+    <title lang="en">Fox Sports 503 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223180000 +1000" stop="20261224000000 +1000" channel="FSP">
-    <title lang="en">Fox Sports 505 programming</title>
+  <programme start="20261229090000 +1000" stop="20261229150000 +1000" channel="FS3">
+    <title lang="en">Fox Sports 503 programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229150000 +1000" stop="20261229210000 +1000" channel="FS3">
+    <title lang="en">Fox Sports 503 programming</title>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261224000000 +1000" stop="20261224060000 +1000" channel="FSP">
@@ -873,165 +868,132 @@
     <title lang="en">Fox Sports 505 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261228120000 +1000" stop="20261228143000 +1000" channel="FSP">
+  <programme start="20261228120000 +1000" stop="20261228180000 +1000" channel="FSP">
     <title lang="en">Fox Sports 505 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223000000 +1000" stop="20261223060000 +1000" channel="SPS">
+  <programme start="20261228180000 +1000" stop="20261229000000 +1000" channel="FSP">
+    <title lang="en">Fox Sports 505 programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229000000 +1000" stop="20261229060000 +1000" channel="FSP">
+    <title lang="en">Fox Sports 505 programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229060000 +1000" stop="20261229120000 +1000" channel="FSP">
+    <title lang="en">Fox Sports 505 programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229120000 +1000" stop="20261229180000 +1000" channel="FSP">
+    <title lang="en">Fox Sports 505 programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229180000 +1000" stop="20261229210000 +1000" channel="FSP">
+    <title lang="en">Fox Sports 505 programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224000000 +1000" stop="20261224060000 +1000" channel="SPS">
     <title lang="en">Fox Sports 506 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223060000 +1000" stop="20261223120000 +1000" channel="SPS">
+  <programme start="20261224060000 +1000" stop="20261224120000 +1000" channel="SPS">
     <title lang="en">Fox Sports 506 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223120000 +1000" stop="20261223180000 +1000" channel="SPS">
+  <programme start="20261224120000 +1000" stop="20261224180000 +1000" channel="SPS">
     <title lang="en">Fox Sports 506 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223180000 +1000" stop="20261224000000 +1000" channel="SPS">
+  <programme start="20261224180000 +1000" stop="20261225000000 +1000" channel="SPS">
     <title lang="en">Fox Sports 506 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261224000000 +1000" stop="20261224014500 +1000" channel="SPS">
+  <programme start="20261225000000 +1000" stop="20261225060000 +1000" channel="SPS">
     <title lang="en">Fox Sports 506 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261224014500 +1000" stop="20261224044500 +1000" channel="SPS">
-    <title lang="en">Al-Nassr - Al Ahli SC</title>
-    <sub-title lang="en">Super Cup</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224044500 +1000" stop="20261224104500 +1000" channel="SPS">
+  <programme start="20261225060000 +1000" stop="20261225120000 +1000" channel="SPS">
     <title lang="en">Fox Sports 506 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261224104500 +1000" stop="20261224164500 +1000" channel="SPS">
+  <programme start="20261225120000 +1000" stop="20261225180000 +1000" channel="SPS">
     <title lang="en">Fox Sports 506 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261224164500 +1000" stop="20261224224500 +1000" channel="SPS">
+  <programme start="20261225180000 +1000" stop="20261226000000 +1000" channel="SPS">
     <title lang="en">Fox Sports 506 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261224224500 +1000" stop="20261225044500 +1000" channel="SPS">
+  <programme start="20261226000000 +1000" stop="20261226060000 +1000" channel="SPS">
     <title lang="en">Fox Sports 506 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261225044500 +1000" stop="20261225104500 +1000" channel="SPS">
+  <programme start="20261226060000 +1000" stop="20261226120000 +1000" channel="SPS">
     <title lang="en">Fox Sports 506 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261225104500 +1000" stop="20261225164500 +1000" channel="SPS">
+  <programme start="20261226120000 +1000" stop="20261226180000 +1000" channel="SPS">
     <title lang="en">Fox Sports 506 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261225164500 +1000" stop="20261225224500 +1000" channel="SPS">
+  <programme start="20261226180000 +1000" stop="20261227000000 +1000" channel="SPS">
     <title lang="en">Fox Sports 506 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261225224500 +1000" stop="20261226044500 +1000" channel="SPS">
+  <programme start="20261227000000 +1000" stop="20261227060000 +1000" channel="SPS">
     <title lang="en">Fox Sports 506 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261226044500 +1000" stop="20261226104500 +1000" channel="SPS">
+  <programme start="20261227060000 +1000" stop="20261227120000 +1000" channel="SPS">
     <title lang="en">Fox Sports 506 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261226104500 +1000" stop="20261226164500 +1000" channel="SPS">
+  <programme start="20261227120000 +1000" stop="20261227180000 +1000" channel="SPS">
     <title lang="en">Fox Sports 506 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261226164500 +1000" stop="20261226224500 +1000" channel="SPS">
+  <programme start="20261227180000 +1000" stop="20261228000000 +1000" channel="SPS">
     <title lang="en">Fox Sports 506 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261226224500 +1000" stop="20261227044500 +1000" channel="SPS">
+  <programme start="20261228000000 +1000" stop="20261228060000 +1000" channel="SPS">
     <title lang="en">Fox Sports 506 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261227044500 +1000" stop="20261227104500 +1000" channel="SPS">
+  <programme start="20261228060000 +1000" stop="20261228120000 +1000" channel="SPS">
     <title lang="en">Fox Sports 506 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261227104500 +1000" stop="20261227164500 +1000" channel="SPS">
+  <programme start="20261228120000 +1000" stop="20261228180000 +1000" channel="SPS">
     <title lang="en">Fox Sports 506 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261227164500 +1000" stop="20261227224500 +1000" channel="SPS">
+  <programme start="20261228180000 +1000" stop="20261229000000 +1000" channel="SPS">
     <title lang="en">Fox Sports 506 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261227224500 +1000" stop="20261228044500 +1000" channel="SPS">
+  <programme start="20261229000000 +1000" stop="20261229060000 +1000" channel="SPS">
     <title lang="en">Fox Sports 506 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261228044500 +1000" stop="20261228104500 +1000" channel="SPS">
+  <programme start="20261229060000 +1000" stop="20261229120000 +1000" channel="SPS">
     <title lang="en">Fox Sports 506 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261228104500 +1000" stop="20261228143000 +1000" channel="SPS">
+  <programme start="20261229120000 +1000" stop="20261229180000 +1000" channel="SPS">
     <title lang="en">Fox Sports 506 programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223000000 +1000" stop="20261223060000 +1000" channel="FSS">
+  <programme start="20261229180000 +1000" stop="20261229210000 +1000" channel="SPS">
+    <title lang="en">Fox Sports 506 programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224000000 +1000" stop="20261224060000 +1000" channel="FSS">
     <title lang="en">Fox Sports More programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223060000 +1000" stop="20261223081500 +1000" channel="FSS">
+  <programme start="20261224060000 +1000" stop="20261224081500 +1000" channel="FSS">
     <title lang="en">Fox Sports More programming</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223081500 +1000" stop="20261223111500 +1000" channel="FSS">
-    <title lang="en">Smith Ross - Owen Robert</title>
-    <sub-title lang="en">World Darts Championship</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223111500 +1000" stop="20261223171500 +1000" channel="FSS">
-    <title lang="en">Fox Sports More programming</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223171500 +1000" stop="20261223223000 +1000" channel="FSS">
-    <title lang="en">Fox Sports More programming</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223223000 +1000" stop="20261223234000 +1000" channel="FSS">
-    <title lang="en">Niko Springer - Ryuta Arihara</title>
-    <sub-title lang="en">World Darts Championship</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223234000 +1000" stop="20261224004000 +1000" channel="FSS">
-    <title lang="en">Joyce Ryan - Kumar Nitan</title>
-    <sub-title lang="en">World Darts Championship</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224004000 +1000" stop="20261224014000 +1000" channel="FSS">
-    <title lang="en">Raymond Smith - Alan Soutar</title>
-    <sub-title lang="en">World Darts Championship</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224014000 +1000" stop="20261224044000 +1000" channel="FSS">
-    <title lang="en">Woodhouse Luke - Man Lok Leung</title>
-    <sub-title lang="en">World Darts Championship</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224044000 +1000" stop="20261224050000 +1000" channel="FSS">
-    <title lang="en">Fox Sports More programming</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224050000 +1000" stop="20261224061500 +1000" channel="FSS">
-    <title lang="en">Wessel Nijman - Hopp Max</title>
-    <sub-title lang="en">World Darts Championship</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224061500 +1000" stop="20261224071500 +1000" channel="FSS">
-    <title lang="en">Ryan Searle - Cameron Crabtree</title>
-    <sub-title lang="en">World Darts Championship</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224071500 +1000" stop="20261224081500 +1000" channel="FSS">
-    <title lang="en">Michael van Gerwen - Barry Keane</title>
-    <sub-title lang="en">World Darts Championship</sub-title>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261224081500 +1000" stop="20261224111500 +1000" channel="FSS">
@@ -1103,24 +1065,28 @@
     <title lang="en">Fox Sports More programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261228111500 +1000" stop="20261228143000 +1000" channel="FSS">
+  <programme start="20261228111500 +1000" stop="20261228171500 +1000" channel="FSS">
     <title lang="en">Fox Sports More programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223000000 +1000" stop="20261223060000 +1000" channel="RTV">
-    <title lang="en">RACING.COM programming</title>
+  <programme start="20261228171500 +1000" stop="20261228231500 +1000" channel="FSS">
+    <title lang="en">Fox Sports More programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223060000 +1000" stop="20261223120000 +1000" channel="RTV">
-    <title lang="en">RACING.COM programming</title>
+  <programme start="20261228231500 +1000" stop="20261229051500 +1000" channel="FSS">
+    <title lang="en">Fox Sports More programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223120000 +1000" stop="20261223180000 +1000" channel="RTV">
-    <title lang="en">RACING.COM programming</title>
+  <programme start="20261229051500 +1000" stop="20261229111500 +1000" channel="FSS">
+    <title lang="en">Fox Sports More programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261223180000 +1000" stop="20261224000000 +1000" channel="RTV">
-    <title lang="en">RACING.COM programming</title>
+  <programme start="20261229111500 +1000" stop="20261229171500 +1000" channel="FSS">
+    <title lang="en">Fox Sports More programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229171500 +1000" stop="20261229210000 +1000" channel="FSS">
+    <title lang="en">Fox Sports More programming</title>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261224000000 +1000" stop="20261224060000 +1000" channel="RTV">
@@ -1195,7 +1161,27 @@
     <title lang="en">RACING.COM programming</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261228120000 +1000" stop="20261228143000 +1000" channel="RTV">
+  <programme start="20261228120000 +1000" stop="20261228180000 +1000" channel="RTV">
+    <title lang="en">RACING.COM programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261228180000 +1000" stop="20261229000000 +1000" channel="RTV">
+    <title lang="en">RACING.COM programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229000000 +1000" stop="20261229060000 +1000" channel="RTV">
+    <title lang="en">RACING.COM programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229060000 +1000" stop="20261229120000 +1000" channel="RTV">
+    <title lang="en">RACING.COM programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229120000 +1000" stop="20261229180000 +1000" channel="RTV">
+    <title lang="en">RACING.COM programming</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229180000 +1000" stop="20261229210000 +1000" channel="RTV">
     <title lang="en">RACING.COM programming</title>
     <category lang="en">Sports</category>
   </programme>
